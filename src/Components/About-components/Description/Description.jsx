@@ -6,14 +6,11 @@ export default function Description () {
       <section className='description-container'>
         <h2 className='description-title'>Descripcion</h2>
         <p className='description-text'>
-          Me llamo Luis Alberto Valdes y soy Desarrollador Web Fullstack.
-          Conozco el funcionamiento de una web de extremo a extremo
-          y me especializo en el ecosistema <strong>JavaScript </strong>
-          con <strong>React/Next.js</strong> para el frontend y <strong>Node.js</strong> con <strong>Express</strong> para el backend.
-          Estoy familiarizado con herramientas de código con IA como <strong>GitHub Copilot</strong> y <strong>Opencode</strong>,
-          y cuento con conocimientos básicos en <strong>CI/CD</strong>, <strong>SQL</strong> y <strong>Testing</strong> con <strong>Playwright</strong>.
-          Trabajo bajo modalidad Freelance / Contractor,
-          facilitando la contratación internacional mediante facturación B2B.
+          Desarrollador Web Full Stack especializado en el ecosistema JavaScript y TypeScript, con sólido manejo del desarrollo de
+          software de extremo a extremo. Buen desenvolvimiento en la creación de interfaces dinámicas y de alto rendimiento
+          utilizando React y Next.js, así como en la arquitectura de servicios Back-End robustos con Node.js y Express.
+          Competente en la integración de bases de datos SQL, pruebas automatizadas con Playwright y flujos básicos de CI/CD.
+          Eficiente en el uso de herramientas de IA como GitHub Copilot para optimizar tiempos de desarrollo.
         </p>
       </section>
     </>

@@ -1,5 +1,5 @@
 import './skills.css'
-import { CssIcon, GitIcon, HtmlIcon, JsIcon, NextJsIcon, NodeIcon, ReactIcon, SqlIcon, TypescriptIcon } from '../../../assets/icons'
+import { CssIcon, DockerIcon, GitIcon, HtmlIcon, JsIcon, NextJsIcon, NodeIcon, ReactIcon, SqlIcon, TypescriptIcon } from '../../../assets/icons'
 
 const skills = [
   { label: 'HTML', Icon: HtmlIcon },
@@ -10,7 +10,8 @@ const skills = [
   { label: 'Next.js', Icon: NextJsIcon },
   { label: 'Node.js', Icon: NodeIcon },
   { label: 'SQL', Icon: SqlIcon },
-  { label: 'Git', Icon: GitIcon }
+  { label: 'Git', Icon: GitIcon },
+  { label: 'Docker', Icon: DockerIcon }
 ]
 
 export default function Skills () {

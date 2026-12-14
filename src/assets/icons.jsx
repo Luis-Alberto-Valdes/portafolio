@@ -8,6 +8,7 @@ import menuBoton from './icons/MenuBoton.svg'
 import nextJsImg from './icons/NextJs.svg'
 import sql from './icons/sql.svg'
 import typescript from './icons/Typescript.svg'
+import docker from './icons/Docker.svg'
 
 export function MenuBotonIcon () {
   return <div className='icons'><img src={menuBoton} alt={menuBoton} /></div>
@@ -47,4 +48,8 @@ export function SqlIcon () {
 
 export function TypescriptIcon () {
   return <div className='icons'> <img src={typescript} alt={typescript} /></div>
+}
+
+export function DockerIcon () {
+  return <div className='icons'> <img src={docker} alt={docker} /></div>
 }

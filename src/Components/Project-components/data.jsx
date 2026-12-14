@@ -8,7 +8,7 @@ const projects = [
   {
     src: Portfolio,
     name: 'Portfolio',
-    href: 'https://luis-alberto-valdes.netlify.app',
+    href: 'https://luisvaldes.dev',
     repo: 'https://github.com/Luis-Alberto-Valdes',
     description: 'Portafolio personal. Agrupa toda la informacion sobre mi y mis proyectos',
     tecn: [<CssIcon key='css' />, <JsIcon key='js' />, <ReactIcon key='react' />]
